@@ -2,6 +2,8 @@
 
 Connect your AI assistant to [Writegarden](https://writegarden.com), the SEO content platform, and give it the know-how to use it well. This repository holds the Writegarden plugin: the connection to Writegarden's MCP server, and four skills that teach the assistant how to work with your workspaces.
 
+This is the plugin for **Claude**. The one for ChatGPT and Codex is at [Writegarden/chatgpt-plugin](https://github.com/Writegarden/chatgpt-plugin).
+
 ## What the assistant can do
 
 | Skill | Use it for |
@@ -24,30 +26,19 @@ You need a Writegarden account. The plugin connects to `https://app.writegarden.
 ### Claude Code
 
 ```
-/plugin install writegarden --marketplace Writegarden/writegarden-plugin
+/plugin install writegarden --marketplace Writegarden/claude-plugin
 ```
 
 ### Claude on the web and desktop
 
 Add Writegarden as a custom connector: Customize → Connectors → Add custom connector, with the address `https://app.writegarden.com/mcp`. The skills in this repository are for clients that install plugins.
 
-### ChatGPT
-
-In a ChatGPT workspace, an admin imports this repository as a plugin marketplace: Admin → Plugins → Add → Import marketplace.
-
-### Codex CLI
-
-```
-codex plugin marketplace add Writegarden/writegarden-plugin
-codex plugin add writegarden@writegarden-plugin
-```
-
 After Writegarden adds new tools, disconnect and connect again to see them.
 
 ## What is in this repository
 
 - `plugins/writegarden/skills/`: the four skills, as plain Markdown you can read.
-- `plugins/writegarden/`: the plugin's manifests and its connection to the Writegarden MCP server. There is no code to run and no credentials: you sign in with your own Writegarden account.
+- `plugins/writegarden/`: the plugin's manifest and its connection to the Writegarden MCP server. There is no code to run and no credentials: you sign in with your own Writegarden account.
 
 The skills send nothing anywhere by themselves. Everything goes through the Writegarden tools you connect.
 
