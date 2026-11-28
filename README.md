@@ -19,18 +19,31 @@
 
 ## Three steps
 
-<table>
-  <tr>
-    <td width="33%"><img src="assets/01-install.gif" alt="Pip wheels a barrow of seed packets into the garden. Step one, install: one line in your assistant." width="100%"></td>
-    <td width="33%"><img src="assets/02-connect.gif" alt="Bea looks closely at what arrived. Step two, connect: sign in to Writegarden once, read only or free to make changes." width="100%"></td>
-    <td width="33%"><img src="assets/03-ask.gif" alt="Lou waters the bed. Step three, ask: in your own words, for example how is my site doing this month." width="100%"></td>
-  </tr>
-  <tr>
-    <td valign="top"><b>01 · Install</b><br>Pip plants the plugin: one line in Claude Code or Codex, one import in ChatGPT. Four skills come with it.</td>
-    <td valign="top"><b>02 · Connect</b><br>Bea checks who is asking. You sign in to Writegarden once and choose: read only, or free to make changes.</td>
-    <td valign="top"><b>03 · Ask</b><br>Lou gets to work. Ask in your own words; the assistant asks you before anything that uses your plan.</td>
-  </tr>
-</table>
+The pictures below are simplified screens, shown in Claude. ChatGPT and Codex take the same three steps; the exact lines for each are under [Install](#install).
+
+### 01 · Add Writegarden
+
+<p align="center">
+  <img src="assets/01-add.gif" alt="A simplified Claude window. The pointer opens Customize, then the Connectors tab, clicks Add custom connector, types the name Writegarden and the address https://app.writegarden.com/mcp, and clicks Add. Writegarden appears in the list of connectors. Pip stands beside the screen holding a seed packet." width="100%">
+</p>
+
+Pip plants it. Open **Customize → Connectors → Add custom connector**, name it Writegarden and paste `https://app.writegarden.com/mcp`.
+
+### 02 · Connect
+
+<p align="center">
+  <img src="assets/02-connect.gif" alt="Writegarden's approval page at app.writegarden.com: Connect Claude to Writegarden. It lists what the assistant will be able to read. The pointer unticks Let it make changes, and the button becomes Allow read-only access; it ticks the box again and clicks Allow access. The page then says Access allowed, returning to your app. Bea stands beside the screen with her magnifying glass." width="100%">
+</p>
+
+Bea checks who is asking. You sign in to Writegarden once and choose: read only, or free to make changes. It can't publish anything either way, and you can disconnect it at any time.
+
+### 03 · Ask
+
+<p align="center">
+  <img src="assets/03-ask.gif" alt="A chat. The question How is my site doing this month is typed and sent. Three Writegarden tools run: list_workspaces, get_workspace_summary and get_content_calendar. The answer, with example data, lists articles published, drafts waiting for review, articles scheduled and AI visibility, and ends with what is worth doing next. Lou stands beside the screen with a pencil." width="100%">
+</p>
+
+Lou gets to work. Ask in your own words; the assistant asks you first for anything that uses your plan. The numbers in the picture are example data.
 
 ## Meet the crew
 
