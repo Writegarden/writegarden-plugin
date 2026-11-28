@@ -1,0 +1,15 @@
+{
+  "name": "writegarden-plugin",
+  "description": "Writegarden for AI assistants: skills for SEO content, keyword research, AI visibility and social content through the Writegarden MCP server. One package for Claude, ChatGPT and Codex.",
+  "owner": {
+    "name": "Digital JATO",
+    "url": "https://writegarden.com"
+  },
+  "plugins": [
+    {
+      "name": "writegarden",
+      "source": "./plugins/writegarden",
+      "description": "Writegarden's MCP connection and skills."
+    }
+  ]
+}

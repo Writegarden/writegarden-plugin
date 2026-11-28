@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "writegarden": {
+      "type": "http",
+      "url": "https://app.writegarden.com/mcp"
+    }
+  }
+}

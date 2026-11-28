@@ -1,0 +1,23 @@
+{
+  "name": "writegarden",
+  "version": "0.4.0",
+  "description": "Work with Writegarden from Claude: SEO articles, keywords and topic clusters, paid SEO research (volumes, competitors, backlinks, rank tracking), AI visibility, and social carousels, posts, images and videos. Connects the Writegarden MCP server and adds skills that keep the model efficient and ask before anything that uses your plan.",
+  "author": {
+    "name": "Digital JATO",
+    "url": "https://writegarden.com"
+  },
+  "homepage": "https://writegarden.com",
+  "repository": "https://github.com/Writegarden/writegarden-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://writegarden.com/privacy",
+  "icon": "./assets/icon.png",
+  "keywords": [
+    "seo",
+    "content",
+    "keyword-research",
+    "ai-visibility",
+    "social-media",
+    "carousels",
+    "mcp"
+  ]
+}
