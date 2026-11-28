@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 280" role="img" aria-label="Lou, your thoughtful writer">
+  <title>Lou, your thoughtful writer</title>
+  <ellipse cx="129" cy="261" rx="67" ry="11" fill="#c5d7c9" opacity=".48"/>
+  <path d="M108 210 103 247M148 210 155 247" stroke="#28563c" stroke-width="22" stroke-linecap="round"/>
+  <path d="M105 250H87M155 250h20" stroke="#183e2c" stroke-width="16" stroke-linecap="round"/>
+  <rect x="87" y="134" width="83" height="89" rx="28" fill="#9fbaa4"/>
+  <path d="M100 143v71h58v-71M106 177h45" fill="#427256" stroke="#427256" stroke-width="10" stroke-linejoin="round"/>
+  <circle cx="106" cy="175" r="4" fill="#edcf7e"/><circle cx="152" cy="175" r="4" fill="#edcf7e"/>
+  <rect x="115" y="185" width="29" height="20" rx="5" fill="#73947b"/>
+  <path d="M91 152 73 192 94 204" fill="none" stroke="#9fbaa4" stroke-width="19" stroke-linecap="round"/><circle cx="94" cy="204" r="10" fill="#e5b385"/>
+  <path d="m165 153 20 29 16-22" fill="none" stroke="#9fbaa4" stroke-width="19" stroke-linecap="round"/>
+  <circle cx="201" cy="159" r="10" fill="#e5b385"/>
+  <g><path d="m201 166 16-47" stroke="#e0aa55" stroke-width="8" stroke-linecap="round"/><path d="m200 167-2 11 7-8" fill="#254630"/><path d="m216 121 2-7" stroke="#ca816b" stroke-width="8" stroke-linecap="round"/></g>
+  <rect x="115" y="114" width="27" height="32" rx="10" fill="#e5b385"/>
+  
+  <circle cx="89" cy="101" r="10" fill="#e5b385"/><circle cx="167" cy="101" r="10" fill="#e5b385"/>
+  <rect x="89" y="62" width="78" height="73" rx="34" fill="#e5b385"/>
+  <g fill="#263829"><ellipse cx="113" cy="98" rx="3.7" ry="5"/><ellipse cx="143" cy="98" rx="3.7" ry="5"/></g>
+  <path d="M120 115q9 9 18-1" fill="none" stroke="#683e28" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="150" cy="113" rx="7" ry="4" fill="#d08268" opacity=".6"/>
+  <g><ellipse cx="127" cy="67" rx="66" ry="13" fill="#d6b872"/><path d="M86 62 94 24q30-13 64 0l10 38" fill="#e7ce8f"/><path d="m88 51 76 0 4 12H85Z" fill="#819780"/><path d="M104 27q21-5 38-1" fill="none" stroke="#f5e4b8" stroke-width="5" stroke-linecap="round"/></g>
+  <g fill="#6c996d"><path d="M43 258v-38" stroke="#477252" stroke-width="3"/><path d="M43 241C17 244 21 221 21 221c22 0 22 20 22 20m0-12c24 0 24-22 24-22-24 1-24 22-24 22"/><path d="M27 255h33l-5 17H32Z" fill="#cc9671"/></g>
+</svg>
